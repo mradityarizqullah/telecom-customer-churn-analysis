@@ -52,6 +52,10 @@ Project notebooks, dashboard screenshots, and supporting materials will be added
 
 This project is for learning and portfolio purposes. The findings describe patterns in the dataset and should not be interpreted as proof of causation.
 
+### Dashboard Preview
+
+![Telecom Customer Churn Dashboard](NAMA-FILE-SCREENSHOT.png)
+
 ## Interactive Dashboard
 
 Explore the interactive Telecom Customer Churn dashboard built with Looker Studio.
