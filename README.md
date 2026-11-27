@@ -54,7 +54,7 @@ This project is for learning and portfolio purposes. The findings describe patte
 
 ### Dashboard Preview
 
-![Telecom Customer Churn Dashboard](NAMA-FILE-SCREENSHOT.png)
+![Telecom Customer Churn Dashboard](telecom-churn-dashboard)
 
 ## Interactive Dashboard
 
